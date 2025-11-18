@@ -1,9 +1,10 @@
 # Laravel Ajax CRUD with jQuery and Modal Forms
 <p align="center"><a href="https://laravelcenter.com/laravel-ajax-crud-with-jquery-and-modal-forms" target="_blank"><img src="public/laravel-modal-form-ajax-crud.webp" width="100%" alt="Laravel Ajax CRUD with jQuery and Modal Forms"></a></p>
 
-[![Laravel](https://img.shields.io/badge/Laravel-12-red)](https://laravel.com/)  
-[![PHP](https://img.shields.io/badge/PHP-8.3-blue)](https://www.php.net/)  
-[![MySQL](https://img.shields.io/badge/MySQL-8.0-lightgrey)](https://www.mysql.com/)  
+[![Laravel](https://img.shields.io/badge/Laravel–12-red)](https://laravel.com/)
+[![Vue.js](https://img.shields.io/badge/Vue–3-green)](https://vuejs.org/)
+[![PHP](https://img.shields.io/badge/PHP–8.3-blue)](https://www.php.net/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap–5-purple)](https://getbootstrap.com/)
 
 This repository contains the complete source code for the tutorial:  
 👉 **Laravel Ajax CRUD with jQuery & Modal Forms – Full Guide**  
